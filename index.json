@@ -15,18 +15,38 @@
       "title": "W3D.HashOnionSeedRatchet & credited slot ratchets: zero-preimage write-once erasure, single-queue multi-step grinding, and cross-queue seed collapse",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "31700",
+        "total_awarded": "31580",
+        "total_impact_points": "298",
+        "total_initial_points": "31282",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4182",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-173-9e6545df2049-187721188c7b",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-173-9e6545df2049-187721188c7b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47649114508",
-      "updatedAt": "2026-12-06T13:21:49.311Z",
+      "updatedAt": "2026-12-06T13:21:55.132Z",
       "commentId": 7457347633,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-172-5ee727a1d77f-922915f54f37",
