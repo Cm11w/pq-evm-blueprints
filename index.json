@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanPcs8288Verifier sum-check, repaired round-0 order: a table with wrong public values passes for at most 37 q^18 of q^19 challenges; gPub drawn too early",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-123-98c9680f0168-41e481697b16.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47609114913",
-      "updatedAt": "2026-12-06T05:00:01.774Z",
+      "updatedAt": "2026-12-06T05:00:07.575Z",
       "commentId": 7451649920,
       "needsResume": true
     },
