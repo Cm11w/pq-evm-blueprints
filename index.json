@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The 1,227-byte SPHINCS- 3,204-byte verifier runtime in EthLib: every path segment decided, authentication path, chain and FORS loops proved",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-214-20e57052bed2-8cef7b3043cb"
       ],
       "report": "reports/pr-219-3cd8803aac89-563452623788.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47693106032",
-      "updatedAt": "2026-12-06T20:13:32.090Z",
+      "updatedAt": "2026-12-06T20:13:37.447Z",
       "commentId": 7463634099,
       "needsResume": true
     },
