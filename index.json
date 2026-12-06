@@ -15,6 +15,23 @@
       "title": "Exact finite-randomness limits for stake-weighted rollup committees",
       "status": "credited",
       "points": "467",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "767",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "767",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "127",
+        "total_award_budgets": "38000",
+        "total_awarded": "37880",
+        "total_impact_points": "457",
+        "total_initial_points": "37423",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5283",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-213-f28980568aba-ef32652fc9f1.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47689906380",
-      "updatedAt": "2026-12-06T19:50:58.126Z",
+      "updatedAt": "2026-12-06T19:51:04.859Z",
       "commentId": 7461740284,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-212-25cabe2dbf1e-cd7051208edb",
