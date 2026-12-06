@@ -15,18 +15,38 @@
       "title": "Correct the completed-committee bias of bounded W3-D weighted sortition",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "23900",
+        "total_awarded": "23780",
+        "total_impact_points": "106",
+        "total_initial_points": "23674",
+        "total_note_points": "6900",
+        "total_reserved_points": "120",
+        "total_returned_points": "3174",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-126-7c3bdc47e77e-070f8cd16e0d",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-126-7c3bdc47e77e-070f8cd16e0d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47612056203",
-      "updatedAt": "2026-12-06T05:25:27.765Z",
+      "updatedAt": "2026-12-06T05:25:33.894Z",
       "commentId": 7452116826,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-123-98c9680f0168-41e481697b16",
