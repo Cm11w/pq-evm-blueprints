@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact finite-randomness limits for stake-weighted rollup committees",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-74-b4bd43a1ad0c-4d65da106fa0"
+      ],
       "report": "reports/pr-213-f28980568aba-ef32652fc9f1.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47689906380",
-      "updatedAt": "2026-12-06T19:33:06.487Z",
+      "updatedAt": "2026-12-06T19:33:12.201Z",
       "commentId": 7461740284,
       "needsResume": true
     },
