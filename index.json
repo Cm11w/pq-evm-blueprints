@@ -15,6 +15,23 @@
       "title": "EIPAA.ForwardCompat8504To8288: the unguarded FRAMEDATACOPY account is spoofable, and mode plus bytes(32) are exactly the guards",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "26500",
+        "total_awarded": "26380",
+        "total_impact_points": "106",
+        "total_initial_points": "26274",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3514",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-138-c39b8998d92e-d2235d2ce816.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47626272476",
-      "updatedAt": "2026-12-06T08:25:17.426Z",
+      "updatedAt": "2026-12-06T08:25:23.513Z",
       "commentId": 7454104796,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-137-f9a5ea4da0d4-942baa9593df",
