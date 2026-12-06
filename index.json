@@ -15,6 +15,23 @@
       "title": "LeanPcs8288Verifier round 2: the final-polynomial check binds the committed table (multiproof binding composed with the test); pass rate under 2^-110, 2^-222",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "120",
+        "initial_points": "3960",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4080",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "600",
+        "total_award_budgets": "27800",
+        "total_awarded": "27680",
+        "total_impact_points": "186",
+        "total_initial_points": "27494",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3694",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-140-929a1a442a0a-6661436d0003.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47629160478",
-      "updatedAt": "2026-12-06T09:02:47.506Z",
+      "updatedAt": "2026-12-06T09:02:53.814Z",
       "commentId": 7454559302,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-136-b9031c01eb7d-011106b027cc",
