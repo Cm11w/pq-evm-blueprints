@@ -15,18 +15,38 @@
       "title": "The calldata side of the EIP-8288 WHIR ladder: exact expected multiproof size, a certified 382,752-gas proof-size floor, and a 9.18% scope bound",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "26200",
+        "total_awarded": "26080",
+        "total_impact_points": "106",
+        "total_initial_points": "25974",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3454",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-130-47f09122e8d7-c95dfd1c4ad2",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-130-47f09122e8d7-c95dfd1c4ad2.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47624449628",
-      "updatedAt": "2026-12-06T07:57:31.110Z",
+      "updatedAt": "2026-12-06T07:57:38.357Z",
       "commentId": 7453895849,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-132-d26685038925-8021f9fe4512",
