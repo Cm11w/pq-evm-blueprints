@@ -15,6 +15,23 @@
       "title": "W3D.SphincsMinus3204YulVerifier: 1,678-byte Yul verifier at 54,685 execution gas, byte-level specification, kernel-checked EthLib runs of the runtime",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "320",
+        "total_award_budgets": "25300",
+        "total_awarded": "25180",
+        "total_impact_points": "106",
+        "total_initial_points": "25074",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "3394",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-120-3eeb5b8d9ad5-8db31ba2bc4a.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47619007516",
-      "updatedAt": "2026-12-06T06:57:43.439Z",
+      "updatedAt": "2026-12-06T06:57:49.168Z",
       "commentId": 7453128288,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-129-6e770c629480-0b42cf843783",
