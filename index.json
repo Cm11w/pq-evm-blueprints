@@ -15,13 +15,30 @@
       "title": "Quorum finality threshold soundness for rollup sortition voting",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "39500",
+        "total_awarded": "39380",
+        "total_impact_points": "617",
+        "total_initial_points": "38763",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5423",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-194-056f1eed2c5e-1dd8ea701319.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47703070383",
-      "updatedAt": "2026-12-06T22:14:02.014Z",
+      "updatedAt": "2026-12-06T22:14:06.886Z",
       "commentId": 7465126772,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-220-fa8429ada0b0-eb037d98a82d",
