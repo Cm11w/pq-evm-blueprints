@@ -15,6 +15,23 @@
       "title": "W3A.MultisigAndRotation: Merkle signer binding, k-of-n distinct signers and epoch-monotone rotation",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1100",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "220",
+        "total_award_budgets": "25900",
+        "total_awarded": "25780",
+        "total_impact_points": "106",
+        "total_initial_points": "25674",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3454",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-132-d26685038925-8021f9fe4512.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47622281015",
-      "updatedAt": "2026-12-06T07:34:41.076Z",
+      "updatedAt": "2026-12-06T07:34:46.306Z",
       "commentId": 7453582821,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-133-547f9ae5202b-f62936782c61",
