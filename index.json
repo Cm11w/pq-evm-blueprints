@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-140-929a1a442a0a-6661436d0003",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-113-b0f416b3e522-4ca167d6ca75",
+            "points": "80",
+            "reason": "The downstream binding proof applies the earlier artifact's soundness clause to the actual batched-multiproof model, obtaining that every accepted distinct-index query is in range and carries the committed leaf hash, unless the node hash collides. It then uses leaf-hash collision exclusion to transfer the final fold check from supplied calldata to committed leaf data. This supplies the entire nontrivial Merkle-binding component of the downstream conclusion. Although the general collision-reduction principle is known mathematics, replacing this artifact requires establishing binding for this specific adjacent-pair merging algorithm, not merely substituting a routine library fact. The award recognizes substantive formal reuse, not discovery of the general principle; unused completeness and repeated-index clauses receive no additional credit."
+          }
+        ],
+        "reason": "Two bands allocate 80 points from the downstream result's existing 120-point reserve. The remaining 40 points return to the downstream contributor, with the existing 480-point upfront payout unchanged and no increase to the fixed 600-point total. The earlier artifact establishes an independently meaningful algorithm-level binding result, while the downstream artifact composes it with leaf-data checks and separate counting and polynomial bounds; the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. The demonstrated use supports band2, but not unusually strong band3 impact: only the soundness component is applied, and the downstream result remains a scoped, abstract final-round analysis rather than full verifier soundness. Identity arrangements play no role."
+      },
       "dependencies": [
         "pr-113-b0f416b3e522-4ca167d6ca75"
       ],
       "report": "reports/pr-140-929a1a442a0a-6661436d0003.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47629160478",
-      "updatedAt": "2026-12-06T08:57:39.911Z",
+      "updatedAt": "2026-12-06T08:57:44.908Z",
       "commentId": 7454559302,
       "needsResume": true
     },
