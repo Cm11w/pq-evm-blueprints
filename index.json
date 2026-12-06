@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "W3C.MerkleSubtreeExtractorQrom: XMSS Merkle divergence extractor and joint QROM query bound",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-175-05deb6ec2299-6d69645c9584.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47676301778",
-      "updatedAt": "2026-12-06T17:27:56.638Z",
+      "updatedAt": "2026-12-06T17:28:02.124Z",
       "commentId": 7461343363,
       "needsResume": true
     },
