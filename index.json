@@ -15,13 +15,30 @@
       "title": "W3C.TweakableHashDomainSep: injective ADRS tweak encoding for EthLib's tweakable hash Th",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "160",
+        "total_award_budgets": "24500",
+        "total_awarded": "24380",
+        "total_impact_points": "106",
+        "total_initial_points": "24274",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "3234",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-128-841c9f09485f-1fafde074322.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47615315819",
-      "updatedAt": "2026-12-06T06:05:52.918Z",
+      "updatedAt": "2026-12-06T06:05:58.395Z",
       "commentId": 7452615125,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-127-c9f980654297-b8ec82e73758",
