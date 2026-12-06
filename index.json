@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "W3C.PrfKetIndistinguishability: secret-seed PRF coupling is a singleton-target recording event at 8q^2/N",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-147-e3859c31f6f8-39217b2d8c14.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47649063959",
-      "updatedAt": "2026-12-06T12:50:46.596Z",
+      "updatedAt": "2026-12-06T12:50:51.732Z",
       "commentId": 7457340362,
       "needsResume": true
     },
