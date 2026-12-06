@@ -15,6 +15,23 @@
       "title": "A symbolic executor for EVM bytecode proved sound for EthLib: decided path segments compose into EthLib runFrame results",
       "status": "credited",
       "points": "560",
+      "walletTotalPoints": {
+        "impact_points": "40",
+        "initial_points": "1660",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1700",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "300",
+        "total_award_budgets": "37200",
+        "total_awarded": "37080",
+        "total_impact_points": "424",
+        "total_initial_points": "36656",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5156",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-214-20e57052bed2-8cef7b3043cb.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47684480263",
-      "updatedAt": "2026-12-06T18:45:17.936Z",
+      "updatedAt": "2026-12-06T18:45:24.001Z",
       "commentId": 7462374684,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-215-4dfa9a84e3cb-0b7d98f6018b",
