@@ -15,6 +15,23 @@
       "title": "W3D.QromCommitRevealVoting gap audit: what a credited QROM proof must contain after two rejected attempts",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "23000",
+        "total_awarded": "23000",
+        "total_impact_points": "106",
+        "total_initial_points": "22894",
+        "total_note_points": "6600",
+        "total_reserved_points": "0",
+        "total_returned_points": "3174",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-60-a78dfdfc2822-c45ddf3ba703",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-121-079f54988bec-b61f4bb2ff96.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47608972903",
-      "updatedAt": "2026-12-06T04:45:25.406Z",
+      "updatedAt": "2026-12-06T04:45:30.292Z",
       "commentId": 7451628900,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-57-9a8d48d5ea7b-8788c02b4b35",
