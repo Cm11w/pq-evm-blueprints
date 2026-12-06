@@ -15,6 +15,23 @@
       "title": "W3D.HashOnionSeedRatchet: the k! tightness conjunct is vacuous on every finite domain and its sharp repair is an exact iff",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "500",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "100",
+        "total_award_budgets": "22100",
+        "total_awarded": "22100",
+        "total_impact_points": "66",
+        "total_initial_points": "22034",
+        "total_note_points": "6300",
+        "total_reserved_points": "0",
+        "total_returned_points": "3094",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-119-d6c54b33abce-55cafca40fc9.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47605036710",
-      "updatedAt": "2026-12-06T04:02:54.942Z",
+      "updatedAt": "2026-12-06T04:03:00.696Z",
       "commentId": 7450995589,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-118-031062fd3c97-6d6d1190e80d",
