@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-160-8ad767380f01-c4aa71815dee",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-112-f831e19b36f7-7a20668f56c1",
+            "points": "26",
+            "reason": "The downstream proof applies clause 2 of Contribution.result to the target set Finset.univ.filter (ForsHit decode exposed), with cardinality bounded by F * r^m. Together with event inclusion and mass monotonicity, this supplies the bound 8*q^2*(F*r^m)/|Y|, which the downstream proof normalizes to 8*q^2*r^m/2^(m*a+z). This is meaningful mathematical use: the earlier artifact supplies the quantum recording argument that the downstream counting and arithmetic do not establish. Band1 recognizes useful formal infrastructure for known mathematics, without discovery credit. An equivalent compressed-oracle multi-target theorem could replace it; the evidence does not establish impact warranting a higher band."
+          }
+        ],
+        "reason": "Allocate one band, paying 26 points from the downstream result's existing 80-point reserve. The evidence demonstrates a coherent dependency between a generic recording theorem and a specialized FORS+C counting application, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The imported definitions and the theorem application are assessed together as one infrastructure contribution. Only the multi-target clause's actual use is credited; unused recording and collision results receive no additional allocation. The demonstrated result concerns fixed exposed sets and a compressed-database event, so it does not establish complete signature security. The remaining 54 reserve points return to the downstream contributor, leaving its existing 320-point upfront payout unchanged and its fixed 400-point total budget intact. No recursive propagation occurs. Identity and account arrangements have no bearing on this decision."
+      },
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-160-8ad767380f01-c4aa71815dee.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47662034550",
-      "updatedAt": "2026-12-06T15:03:23.339Z",
+      "updatedAt": "2026-12-06T15:03:29.296Z",
       "commentId": 7459162032,
       "needsResume": true
     },
