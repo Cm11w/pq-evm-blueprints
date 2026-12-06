@@ -15,6 +15,23 @@
       "title": "EIPAA.ZeroHashSubstitution: exact byte effect of the EIP-8504 bytes(32) substitution on the 96-byte dependency triple, and the cross-frame replay hazard",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "880",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "880",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "160",
+        "total_award_budgets": "38900",
+        "total_awarded": "38780",
+        "total_impact_points": "537",
+        "total_initial_points": "38243",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5383",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-189-9ab3b69f0e8c-aebcc5ba2eff.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47696744559",
-      "updatedAt": "2026-12-06T21:15:23.261Z",
+      "updatedAt": "2026-12-06T21:15:30.654Z",
       "commentId": 7464178296,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-201-b5f0cf6401af-500ad62ccfcc",
