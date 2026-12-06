@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-135-226bbc4e263e-4eac538b1021",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-112-f831e19b36f7-7a20668f56c1",
+            "points": "20",
+            "reason": "The downstream hiding_advantage_le proof concretely applies the earlier result's multi-target preimage clause with query count q+1, constant target set C and C.card = votes, obtaining the compressed-database event bound 8*(q+1)^2*votes/|S|. This reuses the amplitude-level recording proof rather than merely citing or importing it. It merits modest infrastructure impact for formalized known mathematics, not discovery credit. The downstream use is a direct specialization, with no demonstrated reduction to an actual commitment-hiding game or deployed hash, so higher impact is not supported."
+          }
+        ],
+        "reason": "Award one band for useful, replaceable mathematical infrastructure. The evidence supports a genuine earlier-to-later dependency, with no demonstrated circular attribution, artificial splitting or duplicate allocation. Only the multi-target preimage clause is credited; unused recording and collision results receive no additional award. The allocation pays 20 points from the existing 60-point reserve; the remaining 40 return to the downstream contributor. The existing 240-point upfront payout and fixed 300-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-135-226bbc4e263e-4eac538b1021.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47633101724",
-      "updatedAt": "2026-12-06T09:50:12.882Z",
+      "updatedAt": "2026-12-06T09:50:18.672Z",
       "commentId": 7455110723,
       "needsResume": true
     },
