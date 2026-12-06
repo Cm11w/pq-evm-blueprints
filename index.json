@@ -15,6 +15,23 @@
       "title": "W3A.ForsPlusCLoop: C13 FORS+C window arithmetic, forced-zero domain separation and the loop-order root invariant",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1400",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "280",
+        "total_award_budgets": "28100",
+        "total_awarded": "27980",
+        "total_impact_points": "186",
+        "total_initial_points": "27794",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3754",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-139-a872977e9554-23c18a1c1d7d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47630984603",
-      "updatedAt": "2026-12-06T09:18:11.218Z",
+      "updatedAt": "2026-12-06T09:18:17.640Z",
       "commentId": 7454817009,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-140-929a1a442a0a-6661436d0003",
