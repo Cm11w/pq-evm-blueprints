@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-213-f28980568aba-ef32652fc9f1",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-74-b4bd43a1ad0c-4d65da106fa0",
+            "points": "33",
+            "reason": "Concrete mathematical reuse occurs in the downstream raw-ticket counting argument: acceptedPairs defines the classifier, total_card supplies the accepted-pool size, and the one-seat exactness theorem supplies each eligible validator's ticket multiplicity. These counts feed the path-ranking equivalences and hence the necessity and construction of exact finite-tape filters. This is useful verified infrastructure, not citation-only use. However, the reused facts are standard finite counting and can be replaced by direct fiber counting; the recursive retention characterization and seed-size obstruction are downstream advances. The unused adversarial bound and binomial calculation earn no additional credit."
+          }
+        ],
+        "reason": "Award one band, paying 33 points from the existing 100-point reserve. The evidence supports modest infrastructure impact, not substantive reuse beyond routine infrastructure warranting band2 or band3. The earlier one-seat result and later changing-eligibility finite-tape characterization have distinct mathematical scopes; no artificial splitting, circular attribution, or duplicated impact award is demonstrated. Return the remaining 67 reserve points to the downstream contributor, leaving the upfront 400-point payout unchanged. No additional points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-74-b4bd43a1ad0c-4d65da106fa0"
       ],
       "report": "reports/pr-213-f28980568aba-ef32652fc9f1.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47689906380",
-      "updatedAt": "2026-12-06T19:46:08.052Z",
+      "updatedAt": "2026-12-06T19:46:13.869Z",
       "commentId": 7461740284,
       "needsResume": true
     },
