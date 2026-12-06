@@ -15,18 +15,38 @@
       "title": "LeanPcs8288VerifierV7: measured Challenge II gas record, 1,721,660 gas (MCA-128) and 2,924,857 gas (Johnson-128) at 64 claims",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "320",
+        "total_award_budgets": "25600",
+        "total_awarded": "25480",
+        "total_impact_points": "106",
+        "total_initial_points": "25374",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3394",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-125-a8a1ccbd015a-28555ef24790",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-125-a8a1ccbd015a-28555ef24790.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47620501320",
-      "updatedAt": "2026-12-06T07:09:46.715Z",
+      "updatedAt": "2026-12-06T07:09:52.385Z",
       "commentId": 7453341439,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-120-3eeb5b8d9ad5-8db31ba2bc4a",
