@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-219-3cd8803aac89-563452623788",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-214-20e57052bed2-8cef7b3043cb",
+            "points": "80",
+            "reason": "Substantive reuse is demonstrated by the actual loop proofs: climbW applies Lead.seg to climbC to obtain each 245-gas authentication-path iteration, and climbFull0 applies Lead.seg to climbX for the 45-gas return segment, composing these using Lead.trans. Lead.seg invokes the earlier srun_sound simulation theorem, so the decided symbolic segments acquire EthLib execution semantics rather than remaining executor calculations. Replacing this artifact would require rebuilding a sound symbolic-to-EthLib simulation or proving the runtime segments directly, not merely substituting routine list or arithmetic facts. The reusable executor soundness and the downstream program-specific invariants are distinct mathematical contributions. The artificial conjunction inserting leadFrame earns no credit; the substantive segment-soundness applications independently support band2."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The evidence supports meaningful execution-soundness reuse beyond routine infrastructure, but not unusually strong impact warranting band3. Symbolic execution, authentication paths and hash chains are known techniques; this award recognizes the demonstrated formal soundness integration, not discovery of those techniques. There is no demonstrated circular attribution or duplication between the general simulation theorem and the runtime-specific loop refinement. No credit is propagated to unlisted ancestors. The remaining 40 reserve points return to the downstream contributor; the existing 480-point upfront payout and fixed 600-point result budget remain unchanged."
+      },
       "dependencies": [
         "pr-214-20e57052bed2-8cef7b3043cb"
       ],
       "report": "reports/pr-219-3cd8803aac89-563452623788.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47693106032",
-      "updatedAt": "2026-12-06T20:15:45.791Z",
+      "updatedAt": "2026-12-06T20:15:52.263Z",
       "commentId": 7463634099,
       "needsResume": true
     },
