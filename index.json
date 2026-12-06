@@ -15,6 +15,23 @@
       "title": "W3D.HashOnionSeedRatchet: with no slot check, n links reach exactly sum_{j<=n} k^j seed vectors on k queues, not k!; one reveal per slot to all queues leaves 2",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "500",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "100",
+        "total_award_budgets": "31400",
+        "total_awarded": "31280",
+        "total_impact_points": "298",
+        "total_initial_points": "30982",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "4182",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-167-475be06095be-894dd4ae9f01.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47646671660",
-      "updatedAt": "2026-12-06T12:25:57.372Z",
+      "updatedAt": "2026-12-06T12:26:03.830Z",
       "commentId": 7457007889,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-165-15a6a81efc69-51f9272750c1",
