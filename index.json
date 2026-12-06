@@ -15,6 +15,23 @@
       "title": "W3D.Erc4337HybridSunsetAccount: HybridSunsetNoBypass for the HybridPq4337Account reference step",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "32000",
+        "total_awarded": "31880",
+        "total_impact_points": "298",
+        "total_initial_points": "31582",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4242",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-183-2035d2d03cf0-1585ce041835.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47655255729",
-      "updatedAt": "2026-12-06T14:36:50.529Z",
+      "updatedAt": "2026-12-06T14:36:56.655Z",
       "commentId": 7458202024,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-157-58098f4e0b76-bba53781e636",
