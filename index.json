@@ -15,6 +15,23 @@
       "title": "The 1,227-byte SPHINCS- 3,204-byte verifier runtime in EthLib: every path segment decided, authentication path, chain and FORS loops proved",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "120",
+        "initial_points": "2180",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "340",
+        "total_award_budgets": "38600",
+        "total_awarded": "38480",
+        "total_impact_points": "537",
+        "total_initial_points": "37943",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5323",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-219-3cd8803aac89-563452623788.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47693106032",
-      "updatedAt": "2026-12-06T20:20:44.058Z",
+      "updatedAt": "2026-12-06T20:20:52.410Z",
       "commentId": 7463634099,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-213-f28980568aba-ef32652fc9f1",
