@@ -15,6 +15,23 @@
       "title": "W3A.WotsPlusCLoop: digest-to-chain endpoint reconstruction and exact TH1 counts for both wallet profiles",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "24800",
+        "total_awarded": "24680",
+        "total_impact_points": "106",
+        "total_initial_points": "24574",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "3294",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-129-6e770c629480-0b42cf843783.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47617431457",
-      "updatedAt": "2026-12-06T06:35:09.658Z",
+      "updatedAt": "2026-12-06T06:35:15.327Z",
       "commentId": 7452911476,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-120-1121e97863ab-a5b830a00791",
