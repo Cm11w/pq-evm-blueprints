@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-214-20e57052bed2-8cef7b3043cb",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-198-5c038792450e-5d826af51e0a",
+            "points": "40",
+            "reason": "The downstream symbolic-step simulation substantively uses the earlier explicit-frame opcode equations, including mstL and mstX for memory stores, kecL for hashing word-list slices, and retL for one-word returns. These discharge actual instruction-simulation obligations with memory and gas accounting; the expression-evaluation and list lemmas also connect symbolic states to concrete frames. This is useful, replaceable infrastructure formalizing known interpreter semantics, not a mathematical discovery. The artificial insertion of memEffects into the final conjunction earns no credit."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve. The earlier semantics layer and the downstream executor-soundness layer have distinguishable mathematical roles, and substantive reuse is demonstrated beyond the final wrapper's redundant dependency. Nevertheless, these are standard semantic equations that could be reproved from the pinned interpreter, so the evidence supports modest infrastructure impact rather than band2 or band3. No additional award is justified by citations, shared definitions alone, or promised future verifier proofs. The allocation counts the earlier bundle once, without duplicating credit for its individual equations or propagating credit recursively. No circular attribution is demonstrated. The remaining 80 reserve points return to the downstream contributor; the existing 480-point upfront payout and fixed 600-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-198-5c038792450e-5d826af51e0a"
       ],
       "report": "reports/pr-214-20e57052bed2-8cef7b3043cb.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47684480263",
-      "updatedAt": "2026-12-06T18:40:19.019Z",
+      "updatedAt": "2026-12-06T18:40:24.698Z",
       "commentId": 7462374684,
       "needsResume": true
     },
