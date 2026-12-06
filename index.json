@@ -15,18 +15,38 @@
       "title": "LeanPCS-8288 Rung 1, reached analytically: structural gas reduction to ~4,468,109 gas (B* 179) at 128.13 bits",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "41500",
+        "total_awarded": "41380",
+        "total_impact_points": "617",
+        "total_initial_points": "40763",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "5763",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-26-7a50e4e2ec93-1d0f2f407af7",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-26-7a50e4e2ec93-1d0f2f407af7.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47713292224",
-      "updatedAt": "2026-12-06T23:50:25.523Z",
+      "updatedAt": "2026-12-06T23:50:31.433Z",
       "commentId": 7435170753,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-25-7b5da24a1cd1-889f64a55eb0",
