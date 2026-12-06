@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanPcs8288Verifier round 2: the final-polynomial check binds the committed table (multiproof binding composed with the test); pass rate under 2^-110, 2^-222",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-140-929a1a442a0a-6661436d0003.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47629160478",
-      "updatedAt": "2026-12-06T08:54:49.512Z",
+      "updatedAt": "2026-12-06T08:54:54.548Z",
       "commentId": 7454559302,
       "needsResume": true
     },
