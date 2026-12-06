@@ -15,6 +15,23 @@
       "title": "A buffer-free implementation of overlapping EIP-5656 MCOPY",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "37500",
+        "total_awarded": "37380",
+        "total_impact_points": "424",
+        "total_initial_points": "36956",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5216",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-212-25cabe2dbf1e-cd7051208edb.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47685448369",
-      "updatedAt": "2026-12-06T19:19:20.547Z",
+      "updatedAt": "2026-12-06T19:19:25.701Z",
       "commentId": 7462456373,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-214-20e57052bed2-8cef7b3043cb",
