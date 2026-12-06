@@ -20,14 +20,36 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-158-e8af64819243-fa4c7f8ec8ba",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-118-031062fd3c97-6d6d1190e80d",
+            "points": "26",
+            "reason": "The downstream proof applies leanpcs_sumcheck_complete to the lifted table, obtaining the accepted honest reference transcript used to compare round tests and final claims. This is substantive use beyond importing definitions. It merits modest infrastructure credit: completeness is known mathematics and could be reproved. No separate credit is assigned for its indirect use through pr-143."
+          },
+          {
+            "band": 1,
+            "id": "pr-143-ad8f4ffd2b07-022d7f950a39",
+            "points": "26",
+            "reason": "For the new positive-start suffix cases, the downstream proof applies pre_diff to compare accepted runs using the inherited claim-difference and bad-event framework. It also applies roots2 and batroots for the event bounds. These are useful but replaceable components of a standard rigidity argument. The unchanged j = 0 case and restated root bounds do not establish additional discovery or justify a higher band; the suffix induction itself is proved downstream."
+          }
+        ],
+        "reason": "Award two bands total, paying 52 points from the existing 80-point reserve; return the remaining 28 points to the downstream contributor. The upfront 320-point payout and fixed 400-point result budget remain unchanged. The evidence supports distinct mathematical roles for completeness and transcript comparison, without demonstrating artificial splitting or circular attribution. Shared infrastructure, the duplicated base case and inherited bounds are not counted as separate impacts. The demonstrated reuse is replaceable known infrastructure, not unusually strong impact, so the third band is unallocated. No recursive propagation is awarded."
+      },
       "dependencies": [
         "pr-118-031062fd3c97-6d6d1190e80d",
         "pr-143-ad8f4ffd2b07-022d7f950a39"
       ],
       "report": "reports/pr-158-e8af64819243-fa4c7f8ec8ba.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47642654362",
-      "updatedAt": "2026-12-06T11:35:09.760Z",
+      "updatedAt": "2026-12-06T11:35:17.388Z",
       "commentId": 7456437593,
       "needsResume": true
     },
