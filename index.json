@@ -13,7 +13,7 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "W3D.QromCommitRevealVoting gap audit: what a credited QROM proof must contain after two rejected attempts",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-121-079f54988bec-b61f4bb2ff96.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47608972903",
-      "updatedAt": "2026-12-06T04:45:11.734Z",
+      "updatedAt": "2026-12-06T04:45:16.645Z",
       "commentId": 7451628900,
       "needsResume": true
     },
