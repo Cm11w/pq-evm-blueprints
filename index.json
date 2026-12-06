@@ -15,18 +15,38 @@
       "title": "W3D slot ratchet at 13,824 exec gas (depth 20) with 32 fewer calldata bytes; the EIP-7623 floor makes calldata the binding cost",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "24500",
+        "total_awarded": "24380",
+        "total_impact_points": "106",
+        "total_initial_points": "24274",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "3234",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-127-c9f980654297-b8ec82e73758",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-127-c9f980654297-b8ec82e73758.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47614306561",
-      "updatedAt": "2026-12-06T05:53:10.720Z",
+      "updatedAt": "2026-12-06T05:53:16.932Z",
       "commentId": 7452465751,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-124-3e00d66ac25e-fcaf3a6da3b3",
