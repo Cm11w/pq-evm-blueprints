@@ -15,18 +15,38 @@
       "title": "Exact commitment-count and column-payload bounds for variable-size PeerDAS",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "23000",
+        "total_awarded": "23000",
+        "total_impact_points": "106",
+        "total_initial_points": "22894",
+        "total_note_points": "6600",
+        "total_reserved_points": "0",
+        "total_returned_points": "3174",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-57-9a8d48d5ea7b-8788c02b4b35",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-57-9a8d48d5ea7b-8788c02b4b35.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47607985488",
-      "updatedAt": "2026-12-06T04:36:06.090Z",
+      "updatedAt": "2026-12-06T04:36:11.647Z",
       "commentId": 7451452814,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-122-abb40794bcaf-f160231478e6",
