@@ -15,6 +15,23 @@
       "title": "W3C.WotsPlusCChainInversionBound: a strictly-prior WOTS+C forgery records an intermediate ADRS preimage in the compressed oracle state",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "580",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "580",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "100",
+        "total_award_budgets": "31700",
+        "total_awarded": "31580",
+        "total_impact_points": "298",
+        "total_initial_points": "31282",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4182",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-60-a78dfdfc2822-c45ddf3ba703",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-157-58098f4e0b76-bba53781e636.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47655226000",
-      "updatedAt": "2026-12-06T14:19:18.542Z",
+      "updatedAt": "2026-12-06T14:19:24.512Z",
       "commentId": 7458197896,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-169-9f52f0dc17ad-775da57febe1",
