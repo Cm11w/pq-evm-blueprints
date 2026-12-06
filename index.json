@@ -15,6 +15,23 @@
       "title": "W3A.KeccakScratchpad: big-endian MSTORE byte layout of the 84-byte H_msg and 160-byte FORS preimages",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "520",
+        "total_award_budgets": "33900",
+        "total_awarded": "33780",
+        "total_impact_points": "324",
+        "total_initial_points": "33456",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4596",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-187-f2ab2df9405e-a6c3d2841d3b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47669580491",
-      "updatedAt": "2026-12-06T16:16:59.891Z",
+      "updatedAt": "2026-12-06T16:17:05.807Z",
       "commentId": 7460234746,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-168-8d1fffa44589-7ab8ea00351e",
