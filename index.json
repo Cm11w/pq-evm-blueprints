@@ -15,6 +15,23 @@
       "title": "Domain separation of the real tweakable-hash inputs of leanXMSS and leanSPHINCS",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "120",
+        "total_award_budgets": "41200",
+        "total_awarded": "41080",
+        "total_impact_points": "617",
+        "total_initial_points": "40463",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5763",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-25-7b5da24a1cd1-889f64a55eb0.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47713288772",
-      "updatedAt": "2026-12-06T23:35:36.479Z",
+      "updatedAt": "2026-12-06T23:35:42.408Z",
       "commentId": 7442926601,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-17-c1749025b8a2-d9d8edc21422",
