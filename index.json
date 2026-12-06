@@ -15,6 +15,23 @@
       "title": "W3C.ForsPlusCMultiTargetBound: FORS+C forced-zero last-tree and m-tree multi-target QROM bound",
       "status": "credited",
       "points": "374",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "374",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "374",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "54",
+        "total_award_budgets": "32400",
+        "total_awarded": "32280",
+        "total_impact_points": "324",
+        "total_initial_points": "31956",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4296",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-160-8ad767380f01-c4aa71815dee.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47662034550",
-      "updatedAt": "2026-12-06T15:08:44.742Z",
+      "updatedAt": "2026-12-06T15:08:51.483Z",
       "commentId": 7459162032,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-183-2035d2d03cf0-1585ce041835",
