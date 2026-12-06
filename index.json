@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "W3D.QromCommitRevealVoting: an injective 656-bit commit-reveal encoding, a binding-game collision reduction, and a Zhandry QROM hiding bound",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-112-f831e19b36f7-7a20668f56c1"
+      ],
       "report": "reports/pr-135-226bbc4e263e-4eac538b1021.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47633101724",
-      "updatedAt": "2026-12-06T09:38:30.365Z",
+      "updatedAt": "2026-12-06T09:38:35.588Z",
       "commentId": 7455110723,
       "needsResume": true
     },
