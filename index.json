@@ -15,6 +15,23 @@
       "title": "A general reusable certificate-equivalence theorem for the WHIR calculator's B-bit union-bound gate, with positive and negative profile instantiations",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1500",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "240",
+        "total_award_budgets": "30900",
+        "total_awarded": "30780",
+        "total_impact_points": "298",
+        "total_initial_points": "30482",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "4082",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-165-15a6a81efc69-51f9272750c1.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47644324754",
-      "updatedAt": "2026-12-06T12:01:00.946Z",
+      "updatedAt": "2026-12-06T12:01:06.781Z",
       "commentId": 7456669048,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-158-e8af64819243-fa4c7f8ec8ba",
