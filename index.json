@@ -15,6 +15,23 @@
       "title": "Prove the 5-MUL Kronecker foldButterfly with alpha pre-packing returns exactly the deployed fold-step word on every canonical KoalaBear5 input",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1700",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "340",
+        "total_award_budgets": "36600",
+        "total_awarded": "36480",
+        "total_impact_points": "384",
+        "total_initial_points": "36096",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "5076",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-215-4dfa9a84e3cb-0b7d98f6018b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47682767897",
-      "updatedAt": "2026-12-06T18:21:31.572Z",
+      "updatedAt": "2026-12-06T18:21:37.343Z",
       "commentId": 7462059892,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-175-05deb6ec2299-6d69645c9584",
