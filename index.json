@@ -15,6 +15,23 @@
       "title": "LeanPcs8288Verifier sum-check and batching: an accepted transcript is the honest one of the table, except for (36 + batched values) q^20 of q^21 challenges",
       "status": "credited",
       "points": "560",
+      "walletTotalPoints": {
+        "impact_points": "160",
+        "initial_points": "4520",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4680",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "680",
+        "total_award_budgets": "29300",
+        "total_awarded": "29180",
+        "total_impact_points": "246",
+        "total_initial_points": "28934",
+        "total_note_points": "8100",
+        "total_reserved_points": "120",
+        "total_returned_points": "3874",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-143-ad8f4ffd2b07-022d7f950a39.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47637037267",
-      "updatedAt": "2026-12-06T10:37:59.493Z",
+      "updatedAt": "2026-12-06T10:38:06.551Z",
       "commentId": 7455662178,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-148-e1a55d05f013-4678ab4b5264",
