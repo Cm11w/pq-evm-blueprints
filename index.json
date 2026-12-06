@@ -20,13 +20,29 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-175-05deb6ec2299-6d69645c9584",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-112-f831e19b36f7-7a20668f56c1",
+            "points": "60",
+            "reason": "Concrete proof-body reuse supplies the quantitative compressed-database bounds: the downstream proof applies result.2.1 to the pointwise union of internal and leaf target sets, including the domain-separated and concrete numerical cases, and applies result.2.2 for the collision bound. This avoids redoing amplitude-level recording arguments and is substantive infrastructure use, not merely an import or citation. Band1 is appropriate because the bounds are known mathematics and the downstream applications are largely direct specializations; repeated applications do not justify separate awards or discovery credit."
+          }
+        ],
+        "reason": "Award one band, paying 60 points from the existing 180-point reserve. The evidence establishes useful reuse of a coherent earlier infrastructure artifact, without demonstrated artificial splitting or circular attribution. It does not establish impact beyond known infrastructure: the deterministic Merkle divergence argument is proved downstream, and the reused bounds concern compressed-database mass rather than a completed random-oracle success-probability reduction. No higher band is justified. The remaining 120 reserve points return to the downstream contributor; the 720-point upfront payout remains unchanged. No extra points or recursive allocations are issued."
+      },
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-175-05deb6ec2299-6d69645c9584.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47676301778",
-      "updatedAt": "2026-12-06T17:32:14.979Z",
+      "updatedAt": "2026-12-06T17:32:21.073Z",
       "commentId": 7461343363,
       "needsResume": true
     },
