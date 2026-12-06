@@ -15,6 +15,23 @@
       "title": "Prove the 5-MUL Kronecker fp5Mul for LeanPcs8288Verifier returns exactly the deployed fp5Mul word on every canonical KoalaBear5 input",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1100",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "220",
+        "total_award_budgets": "33000",
+        "total_awarded": "32880",
+        "total_impact_points": "324",
+        "total_initial_points": "32556",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "4416",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-188-3aee991a285c-ca7fb95c07c7.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47664366789",
-      "updatedAt": "2026-12-06T15:31:24.750Z",
+      "updatedAt": "2026-12-06T15:31:31.873Z",
       "commentId": 7459496151,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-160-8ad767380f01-c4aa71815dee",
