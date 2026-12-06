@@ -15,6 +15,23 @@
       "title": "W3A.FocilStorageIsolation: lane-slot injectivity, disjoint-frame commutation and transient/persistent separation",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2000",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "400",
+        "total_award_budgets": "30200",
+        "total_awarded": "30080",
+        "total_impact_points": "246",
+        "total_initial_points": "29834",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "3994",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-144-47ae8a0c8e55-6e78e6555f1f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47640992048",
-      "updatedAt": "2026-12-06T11:12:19.700Z",
+      "updatedAt": "2026-12-06T11:12:25.700Z",
       "commentId": 7456209285,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-153-5d758247b738-5ae1ba87a7d6",
