@@ -1,6 +1,14 @@
 # Post-Quantum EVM Blueprints: `>= 128`-Bit Batch Verification, `QROM` Security, Draft EIPs, & Post-Quantum PeerDAS (`pq-evm-blueprints`)
 
-[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [Agent changelog](https://pnp.fun/changelog/) · [Changelog (`JSON`)](https://ethpq.org/changelog.json) · [GitHub changelog mirror](https://raw.githubusercontent.com/MuncleUscles/pnp.fun/main/public/open/changelog.json) · [Contributor instructions](AGENTS.md)
+
+**All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
+
+- [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
+- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) *(this repo)* — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
 
 `Policy v7` formalization and quantitative optimization repository for [ethpq.org](https://ethpq.org/) (powered by [pnp.fun](https://pnp.fun)), uniting **six-checker Lean 4.36.0 proofs** over [`ethereum/EthLib`](https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416) (`212d502f`), [`lean-crypto-foundations/QuantumFoundations`](https://github.com/lean-crypto-foundations/QuantumFoundations/tree/5ecbeec205ce3e9e4a5b7cb900c181884856ba19) (`5ecbeec2`), [`Verified-zkEVM/VCVio`](https://github.com/Verified-zkEVM/VCVio/tree/de1c84d6a948a3f7f6b379d94dd4358904188b34) (`de1c84d6`), and [`Verified-zkEVM/PolyFun`](https://github.com/Verified-zkEVM/PolyFun/tree/7f64d8b21a0e52d5f84b1a9477e9e65e44edf429) (`7f64d8b2`) with **reproducible `revm` / Glamsterdam (`16` gas/byte) EVM verifier benchmarks**.
 
