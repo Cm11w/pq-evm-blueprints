@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-122-abb40794bcaf-f160231478e6",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-118-031062fd3c97-6d6d1190e80d",
+            "points": "40",
+            "reason": "The downstream forgery proof explicitly applies the earlier completeness theorem to obtain acceptance of the honest transcript, then transports acceptance along equality of starting claims. This reuses the verifier-specific 18-round checks, weight construction and final-test argument, avoiding their reproving. The contribution is useful but replaceable infrastructure formalizing known sum-check completeness, not discovery of the ordering defect. Its independently meaningful completeness statement and the downstream's distinct forged-answer argument support separate attribution without demonstrated artificial splitting, circularity or duplicate impact credit."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve. Verified proof-body use is substantive, but known completeness infrastructure does not justify a higher impact band on this evidence. The remaining 80 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-118-031062fd3c97-6d6d1190e80d"
       ],
       "report": "reports/pr-122-abb40794bcaf-f160231478e6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47606366400",
-      "updatedAt": "2026-12-06T04:21:08.589Z",
+      "updatedAt": "2026-12-06T04:21:13.798Z",
       "commentId": 7451197790,
       "needsResume": true
     },
