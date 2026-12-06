@@ -15,6 +15,23 @@
       "title": "LeanPcs8288Verifier from round 4j on: an accepted transcript is the honest one of the round-j table, with nothing assumed about earlier rounds",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "212",
+        "initial_points": "4868",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5080",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "708",
+        "total_award_budgets": "30600",
+        "total_awarded": "30480",
+        "total_impact_points": "298",
+        "total_initial_points": "30182",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "4022",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -49,9 +66,9 @@
       ],
       "report": "reports/pr-158-e8af64819243-fa4c7f8ec8ba.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47642654362",
-      "updatedAt": "2026-12-06T11:40:39.628Z",
+      "updatedAt": "2026-12-06T11:40:46.871Z",
       "commentId": 7456437593,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-144-47ae8a0c8e55-6e78e6555f1f",
