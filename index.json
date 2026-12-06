@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanPcs8288Verifier from round 4j on: an accepted transcript is the honest one of the round-j table, with nothing assumed about earlier rounds",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-158-e8af64819243-fa4c7f8ec8ba.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47642654362",
-      "updatedAt": "2026-12-06T11:30:37.911Z",
+      "updatedAt": "2026-12-06T11:30:44.333Z",
       "commentId": 7456437593,
       "needsResume": true
     },
