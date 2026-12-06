@@ -15,6 +15,23 @@
       "title": "LeanPcs8288Verifier squeezes gamma0 before absorbing yOod0: one forged out-of-domain answer makes any table pass for every depsHash, also with root0 pinned",
       "status": "credited",
       "points": "560",
+      "walletTotalPoints": {
+        "impact_points": "40",
+        "initial_points": "2960",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3000",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "560",
+        "total_award_budgets": "22700",
+        "total_awarded": "22700",
+        "total_impact_points": "106",
+        "total_initial_points": "22594",
+        "total_note_points": "6300",
+        "total_reserved_points": "0",
+        "total_returned_points": "3174",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-122-abb40794bcaf-f160231478e6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47606366400",
-      "updatedAt": "2026-12-06T04:25:39.860Z",
+      "updatedAt": "2026-12-06T04:25:45.727Z",
       "commentId": 7451197790,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-119-d6c54b33abce-55cafca40fc9",
