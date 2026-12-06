@@ -15,15 +15,32 @@
       "title": "W3C.WotsPlusCChainInversionBound: the WOTS+C chain-segment recording event is a pr-112 multi-target preimage event with per-input target bound T",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "31400",
+        "total_awarded": "31280",
+        "total_impact_points": "298",
+        "total_initial_points": "30982",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "4182",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-172-5ee727a1d77f-922915f54f37.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47649076395",
-      "updatedAt": "2026-12-06T13:09:49.018Z",
+      "updatedAt": "2026-12-06T13:09:54.868Z",
       "commentId": 7457342324,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-147-e3859c31f6f8-39217b2d8c14",
