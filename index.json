@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Carry-only privacy-pool appends preserve every public Merkle cache entry with exact per-level carry-assignment counts",
       "status": "credited",
-      "points": "400",
+      "points": "467",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "3034",
@@ -35,15 +35,15 @@
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "67",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-255-f19cfa0c1e7c-4ad1fdd13740",
-        "status": "provisional",
+        "status": "settled",
         "budget": 100,
         "band_points": 33,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "33",
+        "returned_points": "67",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-255-f19cfa0c1e7c-4ad1fdd13740.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47793696801",
-      "updatedAt": "2026-12-07T11:03:47.634Z",
+      "updatedAt": "2026-12-07T11:03:53.323Z",
       "commentId": 7477847793,
       "needsResume": true
     },
