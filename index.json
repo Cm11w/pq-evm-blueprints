@@ -20,13 +20,29 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-251-95c1e732f65a-a6475485574f",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-226-9c28f0d60853-2656d9c27d37",
+            "points": "53",
+            "reason": "The downstream proof substantively applies the certified sibling envelope to every valid occupancy profile and uses its balanced-tree construction to establish attainment of the new workspace maximum. This is necessary mathematical infrastructure, but the envelope itself is prior, established machinery; the downstream work derives a different objective rather than extending the envelope’s result. Band 1 recognizes useful, replaceable infrastructure without duplicating credit for the new theorem."
+          }
+        ],
+        "reason": "Only the prior sibling-envelope result has verified, substantive proof-body use. The downstream contribution is distinct, but its use of that result is supporting infrastructure rather than a further discovery warranting a higher band. No other listed eligible ID is supported as a reused artifact."
+      },
       "dependencies": [
         "pr-226-9c28f0d60853-2656d9c27d37"
       ],
       "report": "reports/pr-251-95c1e732f65a-a6475485574f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47768291880",
-      "updatedAt": "2026-12-07T07:48:13.157Z",
+      "updatedAt": "2026-12-07T07:48:19.390Z",
       "commentId": 7474481592,
       "needsResume": true
     },
