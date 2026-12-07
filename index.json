@@ -15,13 +15,30 @@
       "title": "Audit: the 125-bit ROM vs 62-bit QROM gap is a draft QRPM collision regime, not a merged result",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "55000",
+        "total_awarded": "54820",
+        "total_impact_points": "863",
+        "total_initial_points": "53957",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7677",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-285-b76954e0838d-9cfd2c1a616d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47832193116",
-      "updatedAt": "2026-12-07T15:04:25.401Z",
+      "updatedAt": "2026-12-07T15:04:31.089Z",
       "commentId": 7483710628,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-284-8b3fb325dda3-fe24f0e20e83",
