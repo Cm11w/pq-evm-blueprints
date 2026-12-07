@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "At least 30% of V7 Johnson seeds exceed 60,000 raw proof bytes under a shared containment budget",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-226-9c28f0d60853-2656d9c27d37"
       ],
       "report": "reports/pr-247-9be06bb0196f-4114a047ee9c.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47759646715",
-      "updatedAt": "2026-12-07T06:47:56.062Z",
+      "updatedAt": "2026-12-07T06:48:02.068Z",
       "commentId": 7473217353,
       "needsResume": true
     },
