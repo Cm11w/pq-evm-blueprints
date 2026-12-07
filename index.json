@@ -15,6 +15,23 @@
       "title": "The verifyMultiproof insertion sort on distinct indices equals List.insertionSort: the deployed array shift loop is proved, not only its list model",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1400",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "220",
+        "total_award_budgets": "54100",
+        "total_awarded": "53920",
+        "total_impact_points": "843",
+        "total_initial_points": "53077",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7517",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-270-a9c471e1ff80-47cd0e30cffd.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47818293734",
-      "updatedAt": "2026-12-07T13:19:15.997Z",
+      "updatedAt": "2026-12-07T13:19:22.132Z",
       "commentId": 7481715837,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-276-303d117ccf91-8217de20341b",
