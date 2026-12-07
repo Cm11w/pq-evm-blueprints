@@ -15,6 +15,23 @@
       "title": "Formal lemma: O(1) byte-LUT bitRev equivalence for LeanPcs8288Verifier up to 16-bit domains",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "880",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "880",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "100",
+        "total_award_budgets": "50400",
+        "total_awarded": "50280",
+        "total_impact_points": "810",
+        "total_initial_points": "49470",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6990",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-260-762af5935613-bdb2d299202d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47787346985",
-      "updatedAt": "2026-12-07T10:12:22.463Z",
+      "updatedAt": "2026-12-07T10:12:27.793Z",
       "commentId": 7477228922,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-258-f53bc3707b04-ca672e8dd073",
