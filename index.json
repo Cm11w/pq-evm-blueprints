@@ -15,18 +15,38 @@
       "title": "HybridPq4337Account: _decodeHybrid malleability, cross-phase PQ activation across sunsetEcdsa, and EIP-7623 gas envelope",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "51500",
+        "total_awarded": "51280",
+        "total_impact_points": "810",
+        "total_initial_points": "50470",
+        "total_note_points": "11400",
+        "total_reserved_points": "220",
+        "total_returned_points": "6990",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-266-20f1b600c200-b67d51cec9f7",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-266-20f1b600c200-b67d51cec9f7.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47793696801",
-      "updatedAt": "2026-12-07T11:01:52.625Z",
+      "updatedAt": "2026-12-07T11:01:59.112Z",
       "commentId": 7478144429,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-255-f19cfa0c1e7c-4ad1fdd13740",
