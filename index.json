@@ -15,6 +15,23 @@
       "title": "Big-endian words of fixed length decode injectively: one number, one byte string",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "260",
+        "total_award_budgets": "50100",
+        "total_awarded": "49980",
+        "total_impact_points": "810",
+        "total_initial_points": "49170",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6930",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-228-d3493446b038-21481200aacf.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47777966969",
-      "updatedAt": "2026-12-07T08:47:44.338Z",
+      "updatedAt": "2026-12-07T08:47:49.773Z",
       "commentId": 7475880071,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-232-53ba1ddac411-50ca7c3b73a5",
