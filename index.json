@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact W3-D committee capture probabilities from integer coefficient tables",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-100-8983a2eb6ac3-e5f2c6a41bc4"
       ],
       "report": "reports/pr-244-4ace77faeaff-6bbd0bdc8c20.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47749035825",
-      "updatedAt": "2026-12-07T05:52:24.265Z",
+      "updatedAt": "2026-12-07T05:52:29.806Z",
       "commentId": 7471715693,
       "needsResume": true
     },
