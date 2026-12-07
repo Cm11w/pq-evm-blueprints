@@ -15,6 +15,23 @@
       "title": "An optimal one-word exact-uniform sampler for WHIR over KoalaBear^5",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "80",
+        "total_award_budgets": "41900",
+        "total_awarded": "41780",
+        "total_impact_points": "617",
+        "total_initial_points": "41163",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "5843",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-62-94c62f6ea221-7151b1cd8b2a.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47713295599",
-      "updatedAt": "2026-12-07T00:07:57.489Z",
+      "updatedAt": "2026-12-07T00:08:03.096Z",
       "commentId": 7442305766,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-26-7a50e4e2ec93-1d0f2f407af7",
