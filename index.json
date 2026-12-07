@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "W3C.LeanSphincs464128QromSufCma: the quantum hidden-value bound of EthLib's leanSPHINCS and the coupling of the compressed run with the classical run",
       "status": "credited",
-      "points": "480",
+      "points": "560",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1360",
@@ -35,15 +35,15 @@
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "80",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-223-94adc11d9f11-efecd638e698",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "40",
+        "returned_points": "80",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-223-94adc11d9f11-efecd638e698.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47732741659",
-      "updatedAt": "2026-12-07T02:28:48.849Z",
+      "updatedAt": "2026-12-07T02:28:54.874Z",
       "commentId": 7469405892,
       "needsResume": true
     },
