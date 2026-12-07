@@ -13,13 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "LeanPCS-8288 Rung 2 is unreachable on the V6 baseline: soundness floor and hotspot exhaustion; best ~4,415,381 gas (B* 177)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-37-f031eb828ff5-84c6981fc1bd",
+        "pr-14-249b515f6933-271367bb95c4"
+      ],
       "report": "reports/pr-230-b4bc53672905-490ab82d3ed5.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47720991620",
-      "updatedAt": "2026-12-07T01:22:44.105Z",
+      "updatedAt": "2026-12-07T01:22:48.981Z",
       "commentId": 7467716824,
       "needsResume": true
     },
