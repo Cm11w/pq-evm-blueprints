@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-223-94adc11d9f11-efecd638e698",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-112-f831e19b36f7-7a20668f56c1",
+            "points": "40",
+            "reason": "Concrete mathematical reuse is demonstrated: the downstream proof applies clause 2 of Contribution.result to singleton target sets and to the model's secret-output set, using its cardinality bound to obtain the hidden-value mass estimate. That estimate then supplies the quantum charge in the global seed-elimination inequality. This reuses the earlier amplitude-level analysis rather than merely importing definitions or citing a result. However, the bound is established compressed-oracle mathematics, and the downstream applications specialize its existing interface; the appropriate credit is modest infrastructure impact, not discovery credit. These related applications are counted together, not as separate awards."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the downstream result's existing 120-point reserve. The evidence supports useful reuse of known formal infrastructure, but not a higher impact band. The claimed coupling does not justify an uplift: its displayed proof adds a nonnegative standard-run term to an existing recording bound rather than establishing a stronger comparison of games. No circular dependency or separately rewarded duplicate is evidenced. The remaining 80 reserve points return to the downstream contributor; the existing 480-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-223-94adc11d9f11-efecd638e698.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47732651061",
-      "updatedAt": "2026-12-07T02:25:00.319Z",
+      "updatedAt": "2026-12-07T02:25:06.229Z",
       "commentId": 7469405892,
       "needsResume": true
     },
