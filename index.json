@@ -15,6 +15,23 @@
       "title": "LeanPCS-8288 Rung 2 is unreachable on the V6 baseline: soundness floor and hotspot exhaustion; best ~4,415,381 gas (B* 177)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "42800",
+        "total_awarded": "42680",
+        "total_impact_points": "617",
+        "total_initial_points": "42063",
+        "total_note_points": "9600",
+        "total_reserved_points": "120",
+        "total_returned_points": "5903",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-37-f031eb828ff5-84c6981fc1bd",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-230-b4bc53672905-490ab82d3ed5.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47720991620",
-      "updatedAt": "2026-12-07T01:31:24.735Z",
+      "updatedAt": "2026-12-07T01:31:30.569Z",
       "commentId": 7467716824,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-97-8ec24630e4b5-f8782c84d8b3",
