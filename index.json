@@ -15,15 +15,32 @@
       "title": "Privacy-pool repaired claim binds amount and recipient: completeness, soundness, collision extraction",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "44800",
+        "total_awarded": "44680",
+        "total_impact_points": "657",
+        "total_initial_points": "44023",
+        "total_note_points": "10200",
+        "total_reserved_points": "120",
+        "total_returned_points": "6143",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-42-072f4b88d034-cb169c4db933"
       ],
       "report": "reports/pr-237-af315037d58a-3f70aa844d9e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47741326161",
-      "updatedAt": "2026-12-07T04:08:31.475Z",
+      "updatedAt": "2026-12-07T04:08:39.525Z",
       "commentId": 7470636796,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-236-17716759bb6c-1d0b0b44bba9",
