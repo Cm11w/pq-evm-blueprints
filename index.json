@@ -15,6 +15,23 @@
       "title": "Formal lemma: Range bound and exact involution/bijectivity of O(1) 4-byte-LUT bitRevLUT32 for 32-bit domains (k <= 32)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1420",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "140",
+        "total_award_budgets": "54700",
+        "total_awarded": "54520",
+        "total_impact_points": "863",
+        "total_initial_points": "53657",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7617",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-260-762af5935613-bdb2d299202d",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-278-3fc5e90371ec-3e546137e04f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47826358802",
-      "updatedAt": "2026-12-07T14:18:34.249Z",
+      "updatedAt": "2026-12-07T14:18:40.854Z",
       "commentId": 7482872376,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-272-5e5c397643df-adb307983be5",
