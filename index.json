@@ -15,6 +15,23 @@
       "title": "The deployed fpPow and bitRev loops compute the foldCoset4 base xBase = omega^bitrev(qIdx)",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "48400",
+        "total_awarded": "48160",
+        "total_impact_points": "717",
+        "total_initial_points": "47443",
+        "total_note_points": "10800",
+        "total_reserved_points": "240",
+        "total_returned_points": "6563",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-243-17d0ed8c3e4d-db3c6676babe.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47760645031",
-      "updatedAt": "2026-12-07T07:06:39.458Z",
+      "updatedAt": "2026-12-07T07:06:45.967Z",
       "commentId": 7473363405,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-247-9be06bb0196f-4114a047ee9c",
