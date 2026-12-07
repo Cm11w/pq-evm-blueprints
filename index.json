@@ -15,6 +15,23 @@
       "title": "Hoisting the radix-4 wallet WOTS+C guard preserves acceptance and skips rejected chain work",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4200",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "780",
+        "total_award_budgets": "57200",
+        "total_awarded": "57020",
+        "total_impact_points": "863",
+        "total_initial_points": "56157",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "8117",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-286-bcec081d08bb-e03b9c3c0bc0.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47857829038",
-      "updatedAt": "2026-12-07T16:57:16.755Z",
+      "updatedAt": "2026-12-07T16:57:23.071Z",
       "commentId": 7487439644,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-291-297905a7a1f2-067b01dab485",
