@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-247-9be06bb0196f-4114a047ee9c",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-226-9c28f0d60853-2656d9c27d37",
+            "points": "40",
+            "reason": "The downstream proof applies the earlier profile-envelope bound to actual occupied-prefix sets, obtaining sibling caps of 610, 422, 318 and 241 and hence a 66,864-byte support bound. That bound substantively supports conversion of the new mean lower bound into the 30% tail guarantee. However, the reused upper bound follows from elementary levelwise occupancy bounds and is readily replaceable known infrastructure. The earlier attainment construction and original schedule-specific payload caps are not needed for this downstream conclusion, so the evidence supports modest infrastructure impact rather than discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve; return the remaining 80 points to the downstream contributor. The evidence establishes concrete mathematical reuse, not merely citation or import. The earlier upper-envelope result and downstream containment-based lower-bound analysis have distinct roles, with no demonstrated artificial splitting, circular attribution or duplicate allocation. The upfront payout and fixed total budget remain unchanged, and no recursive propagation occurs."
+      },
       "dependencies": [
         "pr-226-9c28f0d60853-2656d9c27d37"
       ],
       "report": "reports/pr-247-9be06bb0196f-4114a047ee9c.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47759646715",
-      "updatedAt": "2026-12-07T06:50:11.628Z",
+      "updatedAt": "2026-12-07T06:50:17.257Z",
       "commentId": 7473217353,
       "needsResume": true
     },
