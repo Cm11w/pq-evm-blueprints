@@ -15,18 +15,38 @@
       "title": "Exact L1 gas frontier for EIP-8479 LeanDA cell and slice openings",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "42200",
+        "total_awarded": "42080",
+        "total_impact_points": "617",
+        "total_initial_points": "41463",
+        "total_note_points": "9300",
+        "total_reserved_points": "120",
+        "total_returned_points": "5843",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-81-c072e16e1170-a9b6ea5d37b3",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-81-c072e16e1170-a9b6ea5d37b3.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47713299034",
-      "updatedAt": "2026-12-07T00:20:50.128Z",
+      "updatedAt": "2026-12-07T00:20:56.515Z",
       "commentId": 7443920141,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-62-94c62f6ea221-7151b1cd8b2a",
