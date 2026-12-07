@@ -15,13 +15,30 @@
       "title": "Big-endian words read as zero exactly when every byte is zero",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "260",
+        "total_award_budgets": "50100",
+        "total_awarded": "49980",
+        "total_impact_points": "810",
+        "total_initial_points": "49170",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6930",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-224-b0d45af05d09-96413e5c4d13.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47784281444",
-      "updatedAt": "2026-12-07T09:39:17.085Z",
+      "updatedAt": "2026-12-07T09:39:22.764Z",
       "commentId": 7476785112,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-225-fbc6d30ca0ad-de6818dd7db2",
