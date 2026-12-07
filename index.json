@@ -15,6 +15,23 @@
       "title": "Byte-level conformance of the leanVM node-statement pipeline to EIP-8288 dependencies(block)",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "180",
+        "total_award_budgets": "46300",
+        "total_awarded": "46180",
+        "total_impact_points": "677",
+        "total_initial_points": "45503",
+        "total_note_points": "10500",
+        "total_reserved_points": "120",
+        "total_returned_points": "6363",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-98-9e7ffb83b5d1-9f20a14efdce.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47748697912",
-      "updatedAt": "2026-12-07T05:39:32.601Z",
+      "updatedAt": "2026-12-07T05:39:40.039Z",
       "commentId": 7459683369,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-131-1fda4ee4f115-b4546010637f",
