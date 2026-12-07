@@ -15,6 +15,23 @@
       "title": "Prove canonical padded-sibling elision for count-bound LeanDA cell openings",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "120",
+        "total_award_budgets": "42500",
+        "total_awarded": "42380",
+        "total_impact_points": "617",
+        "total_initial_points": "41763",
+        "total_note_points": "9300",
+        "total_reserved_points": "120",
+        "total_returned_points": "5903",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-116-9297c1ac4899-6f288aeb8a2c.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47715992631",
-      "updatedAt": "2026-12-07T00:55:44.120Z",
+      "updatedAt": "2026-12-07T00:55:49.783Z",
       "commentId": 7466975711,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-87-14ec1a7f1f5b-12957ac07079",
