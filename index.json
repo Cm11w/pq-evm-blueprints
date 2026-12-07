@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Lossless WHIR sibling-wire conversion and a sharp workspace bound for the V7 traversal model",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-226-9c28f0d60853-2656d9c27d37"
+      ],
       "report": "reports/pr-251-95c1e732f65a-a6475485574f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47768291880",
-      "updatedAt": "2026-12-07T07:34:28.594Z",
+      "updatedAt": "2026-12-07T07:34:34.139Z",
       "commentId": 7474481592,
       "needsResume": true
     },
