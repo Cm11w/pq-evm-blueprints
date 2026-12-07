@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-131-1fda4ee4f115-b4546010637f",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-2-d3ef11e1c6a4-9381e5a789cd",
+            "points": "20",
+            "reason": "The downstream proof extracts the certified primality of 2130706433 from this exact artifact. It uses p_prime.pos in Nat.mod_lt to establish bounds for lazy and original intermediate values, which feed the fold-equivalence proof, and p_prime.ne_zero supplies the NeZero instance. This is concrete mathematical reuse, not merely an import or a repeated conclusion. However, the arithmetic argument needs only positivity and nonzeroness of the explicit modulus, both readily established directly. The reused certificate therefore merits modest, replaceable infrastructure credit only; the earlier artifact's quintic irreducibility and 2-adicity results are not used here."
+          }
+        ],
+        "reason": "Award one band for demonstrated but readily replaceable known infrastructure. The evidence supports neither substantive reuse of the earlier artifact's deeper results nor unusually strong impact. There is no demonstrated artificial splitting, circular attribution, or duplicate allocation; the certificate's several uses count as one infrastructure contribution, not separate awards. The allocation pays 20 points from the existing 60-point reserve, leaving 40 points to return to the downstream contributor. The existing 240-point upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-2-d3ef11e1c6a4-9381e5a789cd"
       ],
       "report": "reports/pr-131-1fda4ee4f115-b4546010637f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47746625475",
-      "updatedAt": "2026-12-07T05:17:42.737Z",
+      "updatedAt": "2026-12-07T05:17:48.406Z",
       "commentId": 7471380255,
       "needsResume": true
     },
