@@ -15,6 +15,23 @@
       "title": "EIP-8298 SETCODEFROM: pending code-hash frame semantics and irreversible ECDSA retirement",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "580",
+        "total_award_budgets": "52400",
+        "total_awarded": "52220",
+        "total_impact_points": "843",
+        "total_initial_points": "51377",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7177",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-267-ca7ffb19fb03-aa12cfc4b6ff.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47803023504",
-      "updatedAt": "2026-12-07T11:57:03.478Z",
+      "updatedAt": "2026-12-07T11:57:09.436Z",
       "commentId": 7479498286,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-268-0db44b518191-bb58018f2b87",
