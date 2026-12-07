@@ -15,6 +15,23 @@
       "title": "Fuse the auth mode byte into the first wallet signing-preimage store",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1500",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "240",
+        "total_award_budgets": "45700",
+        "total_awarded": "45580",
+        "total_impact_points": "657",
+        "total_initial_points": "44923",
+        "total_note_points": "10500",
+        "total_reserved_points": "120",
+        "total_returned_points": "6263",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-240-09dc13847eb4-5c03b6e781c2.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47745952613",
-      "updatedAt": "2026-12-07T05:00:35.183Z",
+      "updatedAt": "2026-12-07T05:00:40.947Z",
       "commentId": 7471286126,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-225-d9c4409fd9fd-8fd6f7634c52",
