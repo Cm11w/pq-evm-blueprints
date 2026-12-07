@@ -15,6 +15,23 @@
       "title": "Mode 1 multisig witness cursor checks are equivalent to the exact suffix size",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2700",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "480",
+        "total_award_budgets": "51800",
+        "total_awarded": "51680",
+        "total_impact_points": "843",
+        "total_initial_points": "50837",
+        "total_note_points": "11400",
+        "total_reserved_points": "120",
+        "total_returned_points": "7117",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-264-dceedce5e323-601210d59ecc.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47795576374",
-      "updatedAt": "2026-12-07T11:19:21.785Z",
+      "updatedAt": "2026-12-07T11:19:27.994Z",
       "commentId": 7478416795,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-255-f19cfa0c1e7c-4ad1fdd13740",
