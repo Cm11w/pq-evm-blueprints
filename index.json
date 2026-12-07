@@ -15,6 +15,23 @@
       "title": "Native Mode 2 frame-tag comparison refines the typed 117-byte preimage",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "720",
+        "total_award_budgets": "55800",
+        "total_awarded": "55620",
+        "total_impact_points": "863",
+        "total_initial_points": "54757",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7837",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-281-43bde4f8b5c2-4e1bcc62908b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47836602744",
-      "updatedAt": "2026-12-07T15:47:04.768Z",
+      "updatedAt": "2026-12-07T15:47:11.425Z",
       "commentId": 7484338802,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-283-629e5f5413d2-e6cca1e49d07",
