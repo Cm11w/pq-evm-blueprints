@@ -15,6 +15,23 @@
       "title": "Verify packed SWAR refinement of evalPowKernelBase against evalPowKernel in LeanPcs8288Verifier",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "800",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "100",
+        "total_award_budgets": "55500",
+        "total_awarded": "55320",
+        "total_impact_points": "863",
+        "total_initial_points": "54457",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7777",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-283-629e5f5413d2-e6cca1e49d07.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47836341383",
-      "updatedAt": "2026-12-07T15:28:47.687Z",
+      "updatedAt": "2026-12-07T15:28:57.487Z",
       "commentId": 7484300731,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-284-8b3fb325dda3-c83f91c81ac7",
