@@ -15,6 +15,23 @@
       "title": "The wallet flat witness guard refines the typed layout under EVM word arithmetic",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2100",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "360",
+        "total_award_budgets": "48700",
+        "total_awarded": "48580",
+        "total_impact_points": "757",
+        "total_initial_points": "47823",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6703",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-249-9c296f793b71-5131e6154dea.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47762346433",
-      "updatedAt": "2026-12-07T07:23:07.446Z",
+      "updatedAt": "2026-12-07T07:23:13.391Z",
       "commentId": 7473613236,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-247-9be06bb0196f-4114a047ee9c",
