@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formal lemma: O(1) 4-byte-LUT bitRev equivalence for 32-bit NTT and WHIR domains (k <= 32)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-260-762af5935613-bdb2d299202d"
+      ],
       "report": "reports/pr-268-0db44b518191-bb58018f2b87.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47802194285",
-      "updatedAt": "2026-12-07T11:28:47.809Z",
+      "updatedAt": "2026-12-07T11:28:53.106Z",
       "commentId": 7479372919,
       "needsResume": true
     },
