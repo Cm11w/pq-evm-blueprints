@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-244-4ace77faeaff-6bbd0bdc8c20",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-100-8983a2eb6ac3-e5f2c6a41bc4",
+            "points": "40",
+            "reason": "Substantive use is demonstrated: the downstream budgetOk tests binomTail, and its correctness proof applies the stake-weighted component of committee_capture_bound to certify the sufficient branch. The downstream also proves agreement with the earlier capture and stakeDraw semantics. This is useful but replaceable known infrastructure: the exact evaluator supplies a complete fallback, and its coefficient calculation does not depend on the binomial bound. Award one band for certified infrastructure reuse, not discovery credit."
+          }
+        ],
+        "reason": "Allocate 40 points from the existing 120-point reserve. The verified theorem application supports a positive award, but the classical bound's auxiliary role does not justify higher bands. Treat the semantic interface and bound application as one dependency, not separate awards. The evidence shows no circular attribution or artificial splitting. Return the remaining 80 points to the downstream contributor; the upfront payout stays unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-100-8983a2eb6ac3-e5f2c6a41bc4"
       ],
       "report": "reports/pr-244-4ace77faeaff-6bbd0bdc8c20.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47749035825",
-      "updatedAt": "2026-12-07T05:54:07.571Z",
+      "updatedAt": "2026-12-07T05:54:13.707Z",
       "commentId": 7471715693,
       "needsResume": true
     },
