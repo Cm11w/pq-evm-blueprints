@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "W3C.WotsPlusCChainInversionBound: WOTS+C target-sum chain-inversion extractor and compressed-oracle QROM bound",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-284-8b3fb325dda3-fe24f0e20e83.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47831852773",
-      "updatedAt": "2026-12-07T14:45:02.259Z",
+      "updatedAt": "2026-12-07T14:45:09.747Z",
       "commentId": 7483662890,
       "needsResume": true
     },
