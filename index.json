@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formalize lazy-reduced foldButterfly equivalence and OFF_LAZY = 12*P^2 non-underflow for LeanPcs8288Verifier",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-131-1fda4ee4f115-b4546010637f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47746625475",
-      "updatedAt": "2026-12-07T05:09:48.004Z",
+      "updatedAt": "2026-12-07T05:09:55.193Z",
       "commentId": 7471380255,
       "needsResume": true
     },
