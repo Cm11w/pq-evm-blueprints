@@ -15,13 +15,30 @@
       "title": "Formal lemma: eliminate per-query fpInvP in LeanPcs8288Verifier via OMEGA_INV powers",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "580",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "580",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "40",
+        "total_award_budgets": "50100",
+        "total_awarded": "49980",
+        "total_impact_points": "810",
+        "total_initial_points": "49170",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6930",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-256-93358435006b-27ba4937c1b2.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47783741035",
-      "updatedAt": "2026-12-07T09:23:40.202Z",
+      "updatedAt": "2026-12-07T09:23:46.194Z",
       "commentId": 7476708195,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-147-bbd91eeca3db-a0267cf93441",
