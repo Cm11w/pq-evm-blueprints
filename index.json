@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-255-f19cfa0c1e7c-4ad1fdd13740",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-42-072f4b88d034-cb169c4db933",
+            "points": "33",
+            "reason": "The downstream proof extracts the earlier artifact's single-step Merkle insertion law and applies it throughout the batch induction: root correctness supplies each full-tree step, while the preserved Merkle invariant and empty-suffix fact discharge the next step's hypotheses. This is meaningful mathematical reuse, not merely a citation or import. However, incremental Merkle insertion correctness is established, replaceable infrastructure. The downstream carry/cache simulation and exact write-frequency proof are separate new work. No impact credit is assigned to the earlier artifact's unused conservation or nullifier results."
+          }
+        ],
+        "reason": "Award one band, paying 33 points from the downstream result's existing 100-point reserve. The evidence supports useful infrastructure impact, not discovery credit or unusually strong impact. The earlier insertion theorem and later representation-refinement proof have distinct mathematical roles; no artificial splitting, circular attribution, or duplicate allocation is demonstrated. The remaining 67 reserve points return to the downstream contributor, the upfront 400-point payout remains unchanged, and the fixed 500-point total is preserved without recursive propagation."
+      },
       "dependencies": [
         "pr-42-072f4b88d034-cb169c4db933"
       ],
       "report": "reports/pr-255-f19cfa0c1e7c-4ad1fdd13740.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47791628828",
-      "updatedAt": "2026-12-07T10:46:56.328Z",
+      "updatedAt": "2026-12-07T10:47:02.943Z",
       "commentId": 7477847793,
       "needsResume": true
     },
