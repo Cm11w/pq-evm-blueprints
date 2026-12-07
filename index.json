@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-273-e79239233831-e67e4f5880ba",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-260-762af5935613-bdb2d299202d",
+            "points": "20",
+            "reason": "The downstream proof substantively uses the earlier LUT-to-loop equivalence to transfer the loop range bound to the LUT and to rewrite both applications in the LUT involution proof, including the second application after establishing its range precondition. This avoids reproving LUT correctness. The reused mathematics is useful but replaceable known infrastructure, warranting modest impact rather than discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band (20 points) from the existing 60-point reserve. The earlier equivalence and the downstream range/involution result have distinct mathematical content; the supplied evidence does not establish artificial splitting or circular attribution. Repeated rewrites and overlapping auxiliary lemmas receive no separate credit. No stronger impact is demonstrated, so the remaining 40 points return to the downstream contributor. The upfront payout is unchanged, with no new points or recursive propagation."
+      },
       "dependencies": [
         "pr-260-762af5935613-bdb2d299202d"
       ],
       "report": "reports/pr-273-e79239233831-e67e4f5880ba.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47819711637",
-      "updatedAt": "2026-12-07T13:36:44.050Z",
+      "updatedAt": "2026-12-07T13:36:50.655Z",
       "commentId": 7481920292,
       "needsResume": true
     },
