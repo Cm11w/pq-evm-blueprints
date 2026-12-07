@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EVM opcode refinement: CALLDATALOAD + SHR(256 - 8*w) equals big-endian byte slicing for w <= 32",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-260-762af5935613-bdb2d299202d"
+      ],
       "report": "reports/pr-288-b95fb00c6724-19da737efe69.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47843200236",
-      "updatedAt": "2026-12-07T15:52:25.528Z",
+      "updatedAt": "2026-12-07T15:52:32.520Z",
       "commentId": 7485280212,
       "needsResume": true
     },
