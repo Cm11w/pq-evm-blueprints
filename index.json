@@ -15,6 +15,23 @@
       "title": "The deployed squeezeIndices sampler returns the first count distinct masked hash candidates: loop model, length, range and provenance",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "400",
+        "total_award_budgets": "56400",
+        "total_awarded": "56220",
+        "total_impact_points": "863",
+        "total_initial_points": "55357",
+        "total_note_points": "11400",
+        "total_reserved_points": "180",
+        "total_returned_points": "7957",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-289-2b58a103ac4a-69a543318684.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47847870670",
-      "updatedAt": "2026-12-07T16:18:18.368Z",
+      "updatedAt": "2026-12-07T16:18:26.155Z",
       "commentId": 7485964148,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-288-b95fb00c6724-19da737efe69",
