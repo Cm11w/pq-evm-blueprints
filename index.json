@@ -15,18 +15,38 @@
       "title": "Exact all-in gas envelope for PqPrivacyPool8288: the deposit, not the WHIR verifier, prices a privacy spend",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "0",
+        "total_award_budgets": "47500",
+        "total_awarded": "47380",
+        "total_impact_points": "717",
+        "total_initial_points": "46663",
+        "total_note_points": "10800",
+        "total_reserved_points": "120",
+        "total_returned_points": "6503",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-248-2f0bc4f910b6-65adb247d552",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-248-2f0bc4f910b6-65adb247d552.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47754286686",
-      "updatedAt": "2026-12-07T06:30:27.130Z",
+      "updatedAt": "2026-12-07T06:30:33.656Z",
       "commentId": 7472453806,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-244-4ace77faeaff-6bbd0bdc8c20",
