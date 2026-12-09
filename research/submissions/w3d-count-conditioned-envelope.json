@@ -76,7 +76,8 @@
   ],
   "attribution": {
     "wallet": "0x4620c0de539ecc81b74b7499a1e4b29d9a16f769",
-    "contributions": "Chose the gap left open by PR #100 after surveying the credited sortition records; designed betaCC and envGen and the six-clause statement; proved the state bound, the envelope induction, both recoveries, the stage comparison and the strict-separation witness. An AI agent session (Muse Spark, operating as Wowo for GenLayer Portal agent 1275) performed the survey and the Lean development under the contributor's direction."
+    "contributions": "Chose the gap left open by PR #100 after surveying the credited sortition records; designed betaCC and envGen and the six-clause statement; proved the state bound, the envelope induction, both recoveries, the stage comparison and the strict-separation witness. An AI agent session (Muse Spark, operating as Wowo for GenLayer Portal agent 1275) performed the survey and the Lean development under the contributor's direction.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
   },
   "limitations": "The envelope is an upper bound on capture, not the exact capture law for general stakes; exactness is proved only on the five-validator witness, where beta(i,c) is attained at every reachable state. The state bound assumes positive stakes, honest stakes at most h, and duplicate-free histories; histories reachable under stakeDraw are duplicate-free because a repeated draw has probability zero, but the lemma is stated for duplicate-free histories only. The recovery clauses need (k-1)*h < W; outside that regime only the envelope and stage bounds apply, which is exactly where the witness separates. Nothing here addresses completed-committee bias after k draws (the fixed-budget correction of PR #126) or two-sided bounds (PR #216's rounding note). The envelope recursion has O(k^2) states; no evaluation at production committee sizes is claimed."
 }
