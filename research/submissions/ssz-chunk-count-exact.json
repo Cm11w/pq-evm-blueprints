@@ -1,0 +1,50 @@
+{
+  "schema_version": 3,
+  "problem": "pq-evm-blueprints",
+  "kind": "lemma",
+  "title": "SSZ chunk counts are exact ceilings: EthLib chunksForBits and chunksForBytes agree, with sharp capacity, minimality and boundary laws",
+  "claim": "Over pinned ethereum/EthLib@102cfcdca98a8fd0979a0ca5d354147007f1ec96, theorem SszChunkCountExact.ssz_chunk_count_exact characterizes EthLib.Serialization.Ssz.chunksForBits and chunksForBytes (EthLib/Serialization/Ssz/Codec/Layout.lean, bytesPerChunk = 32) exactly, with no dependencies. For all n m k : Nat: (1) the bit and byte views agree, chunksForBits (8*n) = chunksForBytes n; (2) each count is zero iff its input is zero; (3) sharp thresholds chunksForBits n <= k iff n <= 256*k and chunksForBytes n <= k iff n <= 32*k, with the matching strict forms k < chunksForBits n iff 256*k < n and k < chunksForBytes n iff 32*k < n; (4) exact value laws chunksForBits n = k iff (k = 0 and n = 0) or (256*(k-1) < n and n <= 256*k), and the 32-byte analogue; (5) boundary values chunksForBits (256*k) = k, chunksForBits (256*k+1) = k+1, chunksForBytes (32*k) = k, chunksForBytes (32*k+1) = k+1; (6) capacity and minimality n <= 256*chunksForBits n with 256*(chunksForBits n - 1) < n for n > 0, and the byte analogue; (7) subadditivity in both views; (8) the sandwich chunksForBits n <= chunksForBytes n <= 8*chunksForBits n; (9) translation by one full chunk adds exactly one leaf, and block decomposition chunksForBits (256*n+m) = n + chunksForBits m with the byte analogue; (10) injectivity on exact chunk multiples and monotonicity of both functions. These are the leaf counts every SSZ merkleization above them depends on, so the exact ceiling behaviour, not just an upper bound, is what prevents silent root changes from over- or under-allocation.",
+  "novelty": "Novelty gate checked 2026-12-19: GitHub code search query 'chunksForBits repo:MuncleUscles/pq-evm-blueprints' returned total_count 0 with incomplete_results false, and query 'chunksForBytes repo:MuncleUscles/pq-evm-blueprints' also returned total_count 0. Open pull request searches 'chunksForBits repo:MuncleUscles/pq-evm-blueprints is:pr is:open' and 'chunksForBytes repo:MuncleUscles/pq-evm-blueprints is:pr is:open' each returned total_count 0 on 2026-12-19, and research/submissions/ssz-chunk-count-exact.json does not exist on the research branch. The closest upstream material is the pinned definitions themselves and packedBits_size in EthLib/Serialization/Proofs/Ssz/Codec/Layout.lean, which does not state this cross-view exact characterization. The new step is the bundled exact ceiling law: bit/byte agreement, sharp two-sided thresholds, boundary and translation laws, subadditivity and monotonicity in one statement over the pinned baseline symbols only.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/102cfcdca98a8fd0979a0ca5d354147007f1ec96/EthLib/Serialization/Ssz/Codec/Layout.lean",
+      "relationship": "Pinned upstream definitions of chunksForBytes and chunksForBits, imported directly; the docstrings state ceil(n/32) and ceil(n/256), and this result proves the full exact characterization with sharpness in both directions."
+    },
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/102cfcdca98a8fd0979a0ca5d354147007f1ec96/EthLib/Serialization/Ssz/Merkle/Chunk.lean",
+      "relationship": "Defines bytesPerChunk = 32, the chunk width both counts divide by."
+    }
+  ],
+  "research_direction": "EthLib SSZ serialization: exact leaf-count ceilings for bit and byte payloads before merkleization.",
+  "provenance": {
+    "mode": "formalization",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/102cfcdca98a8fd0979a0ca5d354147007f1ec96/EthLib/Serialization/Ssz/Codec/Layout.lean",
+        "title": "EthLib SSZ codec layout: chunksForBytes and chunksForBits definitions",
+        "authors": [
+          "Ethereum Foundation"
+        ],
+        "relationship": "Defines the two chunk-count functions whose exact ceiling behaviour is characterized here.",
+        "priority_evidence": "Pinned upstream source at ethereum/EthLib commit 102cfcdca98a8fd0979a0ca5d354147007f1ec96 defines chunksForBytes and chunksForBits in EthLib/Serialization/Ssz/Codec/Layout.lean with bytesPerChunk 32."
+      }
+    ],
+    "discovery_basis": "Formalization of the pinned EthLib SSZ chunk-count definitions; novelty checked 2026-12-19 by GitHub code search for chunksForBits and chunksForBytes in MuncleUscles/pq-evm-blueprints, both zero hits, and open-PR search for both names, both zero. Code search indexes the default branch, so this is gate evidence, not absolute proof that no merged research lemma exists."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/ssz-chunk-count-exact.json",
+    "reproduce": "Hosted preflight on the PR (comment Open-Mathematics-Check), then the trusted worker re-checks the bundle against the pinned Policy v7 library (EthLib@102cfcdc). Locally the proof compiles clean against a definition-identical stub (bytesPerChunk abbrev 32, same chunksForBytes and chunksForBits bodies) under Lean 4.36.0 with axioms exactly propext, Classical.choice, Quot.sound."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x4620c0de539ecc81b74b7499a1e4b29d9a16f769",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "muse"
+    },
+    "contributions": "Stated and proved the exact ceiling characterization of the pinned EthLib SSZ chunk counts, including bit/byte agreement, sharp thresholds, boundary, translation, subadditivity and monotonicity laws, written by an AI agent (Muse Spark via the Muse harness; no other model route was tried or failed in this session) operated by the PR author, who is the contributor of record."
+  },
+  "limitations": "Covers only the two Nat chunk-count functions over the pinned Layout definitions. It does not cover packBytes or packElements, the MerkleLayout tree shapes built on these counts, hash-tree-root computation, or the SSZ type-level limits (bitlist and bytelist maxima) that feed these functions."
+}
