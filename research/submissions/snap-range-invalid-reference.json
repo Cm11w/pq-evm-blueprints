@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "problem": "pq-evm-blueprints",
+  "kind": "lemma",
+  "title": "Snap range invalid reference: verifyRange and verifyStorageRanges claim more keys from a three-byte branch child that Appendix D equation (207) does not allow",
+  "claim": "Over pinned ethereum/EthLib@e01e59681bcd8bafc31f57d379922995829e2a2c, theorem SnapRangeInvalidReference.snap_range_invalid_reference exhibits a concrete discrepancy at the snap range entry points, for every hash function and with no collision assumption. Appendix D of the Yellow Paper, equation (207), gives a branch child reference n(I, i) exactly three forms: the empty byte string, the child node held inline when its RLP encoding is below 32 bytes, or its 32-byte hash; a three-byte string is none of these, and lookupNode rejects it as invalidReference 3. The devp2p snap specification (execution/snap.md, AccountRange 0x01 and StorageRanges 0x03) makes the proof a list of trie nodes and the more answer the claim that the trie of the root holds keys after the range. But checkSubtree never validates the reference of a subtree after the range: its after case returns reference != empty without resolving it, while the inside case compares the held node byte for byte and the boundary case goes through lookupNode. The witness is the branch whose child 0 is the leaf for the zero key with value #[1] and whose child 1 is the three-byte string #[1, 2, 3], rooted at the hash of its own encoding: verifyRange returns ok true and verifyStorageRanges answers ok more, so the completeness signal is manufactured by a malformed node that is not a node of any trie. The control branch, identical except that child 1 is the empty string, returns ok false, so the signal comes from the invalid reference alone. All caller preconditions hold: one entry, strictly increasing, at the starting key, with a non-empty value and a non-empty proof.",
+  "novelty": "Novelty gate checked 2026-12-29: GitHub code search query 'checkSubtree repo:MuncleUscles/pq-evm-blueprints' returned total_count 0 with incomplete_results false, query 'verifyRange invalidReference repo:MuncleUscles/pq-evm-blueprints' returned total_count 0 with incomplete_results false, and query 'snap-range-invalid-reference repo:MuncleUscles/pq-evm-blueprints' returned total_count 0. Open pull request search for checkSubtree returned total_count 0 and for invalidReference returned total_count 0. Open pull request search for verifyRange returned total_count 2: PR 4160, the verifyRange entry-gate frontier for unsorted, beforeStart and emptyValue precedence, which does not touch the after-range reference semantics; and PR 2711, an export classification that likewise does not state it. Open pull request search for snap range proof returned total_count 1: PR 2893, a snap full-account export classification, not range reference validation. The slug file does not exist on the research branch. Note code search indexes the default branch, so the open pull request checks are the determining novelty evidence.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/e01e59681bcd8bafc31f57d379922995829e2a2c/EthLib/Execution/Trie/Range.lean",
+      "relationship": "Pinned upstream verifyRange, checkSubtree and lookupNode; lookupNode quotes Appendix D equation (207) and rejects a three-byte reference, while the after case of checkSubtree returns reference != empty unvalidated."
+    },
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/e01e59681bcd8bafc31f57d379922995829e2a2c/EthLib/Execution/Network/SnapRange.lean",
+      "relationship": "Pinned upstream snap entry points verifyStorageRanges and RangeAnswer.ofMore, turning the verifyRange boolean into the more answer."
+    },
+    {
+      "reference": "https://ethereum.github.io/yellowpaper/paper.pdf",
+      "relationship": "Yellow Paper Appendix D, equation (207): a branch child reference is the empty string, the inline node below 32 encoding bytes, or the 32-byte hash; no other byte string is a node reference."
+    },
+    {
+      "reference": "https://github.com/ethereum/devp2p/blob/master/execution/snap.md",
+      "relationship": "Devp2p snap specification, AccountRange (0x01) and StorageRanges (0x03): the proof is a list of trie nodes and the more answer claims keys after the range."
+    }
+  ],
+  "research_direction": "EthLib snap range proofs: validate every child reference against Appendix D equation (207), as lookupNode does on the boundary path.",
+  "provenance": {
+    "mode": "formalization",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/e01e59681bcd8bafc31f57d379922995829e2a2c/EthLib/Execution/Trie/Range.lean",
+        "title": "EthLib trie range proofs: verifyRange, checkSubtree, lookupNode",
+        "authors": [
+          "Ethereum Foundation"
+        ],
+        "relationship": "Defines the range checker whose after case accepts an invalid reference and lookupNode, which rejects the same reference.",
+        "priority_evidence": "Pinned upstream source at ethereum/EthLib commit e01e59681bcd8bafc31f57d379922995829e2a2c defines checkSubtree with an after case returning reference != empty and lookupNode rejecting sizes other than 0 and 32 as invalidReference, quoting Appendix D."
+      },
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/e01e59681bcd8bafc31f57d379922995829e2a2c/EthLib/Execution/Network/SnapRange.lean",
+        "title": "EthLib snap range answers: verifyStorageRanges",
+        "authors": [
+          "Ethereum Foundation"
+        ],
+        "relationship": "Defines the snap entry point that turns the range boolean into the more answer.",
+        "priority_evidence": "Pinned upstream source at ethereum/EthLib commit e01e59681bcd8bafc31f57d379922995829e2a2c defines verifyStorageRanges returning RangeAnswer.ofMore of the verifyRange result for the last range."
+      },
+      {
+        "reference": "https://ethereum.github.io/yellowpaper/paper.pdf",
+        "title": "Ethereum Yellow Paper, Appendix D",
+        "authors": [
+          "Gavin Wood"
+        ],
+        "relationship": "Normative definition of the trie node composition and child reference n(I, i), equation (207).",
+        "priority_evidence": "Appendix D equation (207) allows only the empty string, the inline node below 32 encoding bytes, or the 32-byte hash as a branch child reference."
+      },
+      {
+        "reference": "https://github.com/ethereum/devp2p/blob/master/execution/snap.md",
+        "title": "Devp2p snap protocol specification",
+        "authors": [
+          "Ethereum Foundation"
+        ],
+        "relationship": "Normative snap AccountRange and StorageRanges messages whose proofs and more answer the checker validates.",
+        "priority_evidence": "The snap specification states the proof is a list of trie nodes proving the range and the answer signals whether keys remain after the range."
+      }
+    ],
+    "discovery_basis": "Bug-hunting over the pinned EthLib snap range checker against Appendix D equation (207): the after-range case was read against lookupNode on the boundary path and found to return the completeness signal from an unvalidated reference."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/snap-range-invalid-reference.json",
+    "reproduce": "Hosted preflight on the PR (comment Open-Mathematics-Check), then the trusted worker re-checks the bundle against the pinned Policy v7 library (EthLib@e01e5968). Each conjunct is a separate helper lemma: the boundary leaf and the after-range children are discharged by two helper lemmas, the mapM over the sixteen children by kernel reduction, and the concrete root encodings are decoded through the pinned RLP round-trip theorem decode_encode with a kernel-checked encode equation instead of unfolding the well-founded decoder with simp. Locally the proof architecture was checked against a simplified stub model of the pinned definitions (stub is not proof against the real library; decode_encode, patricialize and keccak were stubbed there)."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x4620c0de539ecc81b74b7499a1e4b29d9a16f769",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "muse"
+    },
+    "contributions": "Found and formalized the invalid-reference completeness signal in the pinned EthLib snap range checker, with the control branch and lookupNode comparison, written by an AI agent (Muse Spark via the Muse harness; no other model route was tried or failed in this session) operated by the PR author, who is the contributor of record."
+  },
+  "limitations": "The witness root is defined as the hash of the witness encoding, for an arbitrary hash function; it does not exhibit a forgery against the root of a genuine trie, since a genuine branch cannot contain the three-byte reference. It shows the snap checker manufactures the more completeness signal from a malformed proof node instead of rejecting it as lookupNode does on the boundary path, so a client trusting the answer believes keys remain after the range on the word of a node that is not a trie node at all."
+}
